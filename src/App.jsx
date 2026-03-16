@@ -15,7 +15,7 @@ function App() {
         <ToastContainer />
 
         <Routes>
-          <Route path="/Home" index exact element={<Home />} />
+          <Route path="/Home" element={<Home />} />
           <Route path="/About" element={<About />} />
           <Route path="/products" element={<Products />} />
 
