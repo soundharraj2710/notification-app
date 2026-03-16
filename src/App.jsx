@@ -10,12 +10,12 @@ import Products from "./pages/Products";
 function App() {
   return (
     <ToastProvider>
-      <BrowserRouter basename="/notification-hub">
+      <BrowserRouter basename="/notification-app">
         <Navbar />
         <ToastContainer />
 
         <Routes>
-          <Route path="/Home" element={<Home />} />
+          <Route path="/" index element={<Home />} />
           <Route path="/About" element={<About />} />
           <Route path="/products" element={<Products />} />
 
